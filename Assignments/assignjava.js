@@ -68,7 +68,7 @@ function checkAnswer(option, correctAnswer) {
     if (option.value === correctAnswer) {
         option.parentElement.classList.add("correct");
     } else {
-        option.parentElement.classList.add("wrong");
+        option.parentElement.classList.add("wrong");.
     }
 }
 function submitQuiz() {
